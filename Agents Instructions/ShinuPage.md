@@ -26,3 +26,7 @@ Implementation notes:
 - Theme classes are toggled in `app.js` via `setResultTheme(key)`.
 - Colors are defined in `styles.css` using `body.result-yes` / `body.result-no`.
 
+## Typography
+
+- The main sentence text size is controlled by `.output { font-size: clamp(...) }` in `styles.css`.
+
