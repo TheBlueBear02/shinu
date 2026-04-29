@@ -1,0 +1,75 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+body {
+  font-family:
+    "Assistant",
+    "Segoe UI",
+    Arial,
+    "Helvetica Neue",
+    sans-serif;
+  background: #fafafa;
+  color: #1a1a1a;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #121212;
+    color: #e8e8e8;
+  }
+}
+
+body.result-yes {
+  background: #19a24a;
+  color: #ffffff;
+}
+
+body.result-no {
+  background: #c62828;
+  color: #ffffff;
+}
+
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: max(1.25rem, env(safe-area-inset-top, 0px) + 0.5rem)
+    max(1.25rem, env(safe-area-inset-right, 0px) + 0.75rem)
+    max(1.25rem, env(safe-area-inset-bottom, 0px) + 0.5rem)
+    max(1.25rem, env(safe-area-inset-left, 0px) + 0.75rem);
+}
+
+.output {
+  margin: 0;
+  text-align: center;
+  line-height: 1.55;
+  max-width: min(90vw, 40ch);
+  font-size: clamp(1.125rem, 4.2vw, 1.5rem);
+  font-weight: 400;
+  unicode-bidi: plaintext;
+}
+
+.output.is-error {
+  color: #b00020;
+}
+
+@media (prefers-color-scheme: dark) {
+  .output.is-error {
+    color: #ff8a8a;
+  }
+}
