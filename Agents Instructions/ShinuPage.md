@@ -28,5 +28,5 @@ Implementation notes:
 
 ## Typography
 
-- The main sentence text size is controlled by `.output { font-size: clamp(...) }` in `styles.css`.
+- The main sentence text size/weight is controlled by `.output { font-size: clamp(...); font-weight: ... }` in `styles.css`.
 

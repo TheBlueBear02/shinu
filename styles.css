@@ -59,8 +59,8 @@ body.result-no {
   text-align: center;
   line-height: 1.55;
   max-width: min(90vw, 40ch);
-  font-size: clamp(1.35rem, 5vw, 1.9rem);
-  font-weight: 400;
+  font-size: clamp(1.65rem, 6vw, 2.4rem);
+  font-weight: 600;
   unicode-bidi: plaintext;
 }
 
